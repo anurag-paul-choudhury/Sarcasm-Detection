@@ -1,5 +1,5 @@
 # SarcasmSense — Real-Time Sarcasm Detection
-**NLP Mini Project | B.Tech / MCA | Subject: Natural Language Processing**
+**NLP Mini Project | B.Tech | Subject: Natural Language Processing**
 
 ## Topic
 Real-Time Sarcasm Detection in English and Hindi with Speech and Text Input
